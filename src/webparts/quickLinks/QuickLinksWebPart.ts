@@ -3,11 +3,11 @@ import * as ReactDom from 'react-dom';
 import { Version } from '@microsoft/sp-core-library';
 import { BaseClientSideWebPart } from '@microsoft/sp-webpart-base';
 import { IPropertyPaneConfiguration, PropertyPaneDropdown, PropertyPaneToggle, PropertyPaneSlider, PropertyPaneTextField } from '@microsoft/sp-property-pane';
-import { IQuickLink } from './models/ILink';
-import { ILayoutOptions } from './models/ILayout';
-import { QuickLinks } from './components/QuickLinks';
-import { getLayout, getLayouts } from './layouts/registry';
-import './layouts';
+import { IQuickLink } from '../../models/ILink';
+import { ILayoutOptions } from '../../models/ILayout';
+import { QuickLinks } from '../../common/components/QuickLinks/QuickLinks';
+import { getLayout, getLayouts } from '../../data/layoutRegistry';
+import '../../common/components/Layouts';
 
 export interface IQuickLinksWebPartProps extends ILayoutOptions {
   title: string;

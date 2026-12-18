@@ -1,11 +1,11 @@
 import * as React from 'react';
 import { Icon } from '@fluentui/react/lib/Icon';
 import { IconButton } from '@fluentui/react/lib/Button';
-import { ILayoutProps, ILayoutDefinition } from '../models/ILayout';
-import { IQuickLink } from '../models/ILink';
-import { registerLayout } from './registry';
-import { renderTemplate, DEFAULT_CUSTOM_TEMPLATE } from './templateEngine';
-import styles from '../components/QuickLinks.module.scss';
+import { ILayoutProps, ILayoutDefinition } from '../../../models/ILayout';
+import { IQuickLink } from '../../../models/ILink';
+import { registerLayout } from '../../../data/layoutRegistry';
+import { renderTemplate, DEFAULT_CUSTOM_TEMPLATE } from '../../../helpers/templateEngine';
+import styles from '../QuickLinks/QuickLinks.module.scss';
 
 /* ---------- shared pieces ---------- */
 const Thumb: React.FC<{ link: IQuickLink; size: number; showIcon: boolean }> = ({ link, size, showIcon }) => {

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "spfx-quicklinks-client-side-solution",
+    "id": "98707fb5-9c3f-4cec-9404-5cd0f97bf334",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.15.2"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spfx-quicklinks description"
+      },
+      "longDescription": {
+        "default": "spfx-quicklinks description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "spfx-quicklinks Feature",
+        "description": "The feature that activates elements of the spfx-quicklinks solution.",
+        "id": "f5df1607-d971-485b-bae3-af7e7c99b983",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-quicklinks.sppkg"
+  }
+}

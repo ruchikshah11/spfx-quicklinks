@@ -1,12 +1,12 @@
 import * as React from 'react';
 import { DisplayMode } from '@microsoft/sp-core-library';
 import { ActionButton } from '@fluentui/react/lib/Button';
-import { IQuickLink } from '../models/ILink';
-import { ILayoutOptions } from '../models/ILayout';
-import { getLayout } from '../layouts/registry';
-import { LinkEditPanel } from './LinkEditPanel';
+import { IQuickLink } from '../../../models/ILink';
+import { ILayoutOptions } from '../../../models/ILayout';
+import { getLayout } from '../../../data/layoutRegistry';
+import { LinkEditPanel } from '../LinkEditPanel/LinkEditPanel';
 import styles from './QuickLinks.module.scss';
-import '../layouts'; // registers built-in layouts
+import '../Layouts'; // registers built-in layouts
 
 export interface IQuickLinksProps {
   title: string;

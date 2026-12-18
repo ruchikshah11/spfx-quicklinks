@@ -4,7 +4,7 @@ import { TextField } from '@fluentui/react/lib/TextField';
 import { Toggle } from '@fluentui/react/lib/Toggle';
 import { ChoiceGroup } from '@fluentui/react/lib/ChoiceGroup';
 import { PrimaryButton, DefaultButton } from '@fluentui/react/lib/Button';
-import { IQuickLink } from '../models/ILink';
+import { IQuickLink } from '../../../models/ILink';
 
 export interface IEditPanelProps { link?: IQuickLink; onSave: (l: IQuickLink) => void; onDismiss: () => void; }
 

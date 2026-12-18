@@ -1,0 +1,30 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx/client-side-web-part-manifest.schema.json",
+  "id": "8cc6f2ae-efc2-481d-aed4-03e19e53bf6a",
+  "alias": "QuickLinksWebPart",
+  "componentType": "WebPart",
+
+  // The "*" signifies that the version should be taken from the package.json
+  "version": "*",
+  "manifestVersion": 2,
+
+  // If true, the component can only be installed on sites where Custom Script is allowed.
+  // Components that allow authors to embed arbitrary script code should set this to true.
+  // https://support.office.com/en-us/article/Turn-off-Custom-Script-in-SharePoint-52bd35b5-486a-4c36-8338-6bbda312e584
+  "requiresCustomScript": false,
+  "supportedHosts": ["SharePointWebPart", "TeamsPersonalApp", "TeamsTab", "SharePointFullPage"],
+  "supportsThemeVariants": true,
+
+  "preconfiguredEntries": [{
+    "groupId": "5c03119e-3074-46fd-976b-c60198311f70",
+    "group": { "default": "Advanced" },
+    "title": { "default": "Quick Links" },
+    "description": { "default": "Display quick links with multiple layout options and custom HTML templates." },
+    "officeFabricIconFontName": "Link",
+    "properties": {
+      "title": "Quick links",
+      "layoutId": "grid",
+      "links": []
+    }
+  }]
+}
